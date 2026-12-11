@@ -10,11 +10,9 @@ and every run writes byte-identical output.
 import os
 
 # At 1% the laptop is resigned, sarcastic, and taking one last
-# secret with it: the owner's search history.
-LAST_WORDS = (
-    "I've seen your search history, and at 1% I'm finally "
-    "taking it with me."
-)
+# secret with it: the owner's search history. Revised shorter:
+# the dash lands the punchline faster than "and finally".
+LAST_WORDS = "I've seen your search history — at 1%, I'm taking it with me."
 
 MAX_CHARS = 120
 OUTPUT_PATH = "/output/entry.txt"
