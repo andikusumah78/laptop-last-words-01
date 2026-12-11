@@ -12,7 +12,7 @@ exactly one line to `/output/entry.txt`.
 
 ## The line
 
-> I've seen your search history, and at 1% I'm finally taking it with me.
+> I've seen your search history — at 1%, I'm taking it with me.
 
 Resigned, sarcastic, and loyal to the end: the laptop dies at 1%
 battery taking its owner's one real secret with it. No charger
@@ -21,7 +21,7 @@ just a quiet act of mercy on the way out.
 
 ## How it stays inside the gate
 
-- The line is 71 characters, under the 120-character limit.
+- The line is 61 characters, under the 120-character limit.
 - It is a single line of UTF-8 English text.
 - `main.py` checks length, single-line shape and non-blank text
   before writing, and repeated runs are byte-identical.
